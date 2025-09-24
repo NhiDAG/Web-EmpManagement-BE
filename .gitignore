@@ -1,0 +1,13 @@
+# Ignore secrets
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# 🔒 Ignore config chứa secret
+**/appsettings.Development.json
+**/appsettings.json
+
+
+# Ignore build output
+bin/
+obj/
